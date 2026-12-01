@@ -245,7 +245,8 @@ section,
 }
 
 .role,
-.school {
+.school,
+.award {
   display: grid;
   grid-template-columns: minmax(9rem, 16rem) minmax(0, 1fr);
   gap: 0.75rem 2rem;
@@ -254,7 +255,8 @@ section,
 }
 
 .role h3,
-.school h3 {
+.school h3,
+.award h3 {
   margin: 0;
   font-size: 1.15rem;
   letter-spacing: -0.03em;
@@ -266,20 +268,30 @@ section,
   font-size: 0.92rem;
 }
 
-.role ul {
+.role ul,
+.award ul {
   margin: 0;
   padding-left: 1.1rem;
 }
 
-.role li + li {
+.role li + li,
+.award li + li {
   margin-top: 0.45rem;
 }
 
-.school p {
+.school p,
+.award p {
   margin: 0;
 }
 
-.school a {
+.award p + p,
+.award ul,
+.award ul + p {
+  margin-top: 0.45rem;
+}
+
+.school a,
+.award a {
   font-weight: 650;
 }
 
@@ -347,9 +359,18 @@ section,
   flex-direction: column;
 }
 
-.quote-wrap {
+.quotes {
   margin-top: clamp(3rem, 8vh, 6rem);
+}
+
+.quote-wrap {
   max-width: 74rem;
+}
+
+.quote-wrap + .quote-wrap {
+  margin-top: clamp(2.75rem, 6vh, 4.5rem);
+  padding-top: clamp(2.5rem, 5vh, 3.5rem);
+  border-top: 1px solid var(--line);
 }
 
 .quote-label {
@@ -367,6 +388,13 @@ section,
 .person-role {
   margin: 0.15rem 0 0;
   font-size: clamp(1.15rem, 1.7vw, 1.45rem);
+  font-weight: 500;
+}
+
+.quote-date {
+  margin: 0.35rem 0 0;
+  color: var(--muted);
+  font-size: clamp(1rem, 1.45vw, 1.2rem);
   font-weight: 500;
 }
 
@@ -549,6 +577,7 @@ blockquote::before {
   .about-grid,
   .role,
   .school,
+  .award,
   .courses li,
   .cert-grid {
     grid-template-columns: 1fr;

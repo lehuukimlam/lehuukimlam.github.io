@@ -114,6 +114,38 @@ const sections = [
         </div>
 
         <div class="block">
+          <h2>Awards</h2>
+          {profile.awards.map((award) => (
+            <article class="award">
+              <div>
+                <h3>{award.title}</h3>
+                <p class="meta">{award.org}</p>
+                <p class="meta">{award.when}</p>
+              </div>
+              {(award.lines.length > 0 || award.points.length > 0 || award.href) && (
+                <div>
+                  {award.lines.map((line) => (
+                    <p>{line}</p>
+                  ))}
+                  {award.points.length > 0 && (
+                    <ul>
+                      {award.points.map((point) => (
+                        <li>{point}</li>
+                      ))}
+                    </ul>
+                  )}
+                  {award.href && (
+                    <p>
+                      <a href={award.href}>{award.hrefLabel}</a>
+                    </p>
+                  )}
+                </div>
+              )}
+            </article>
+          ))}
+        </div>
+
+        <div class="block">
           <h2>Education</h2>
           {profile.education.map((school) => (
             <article class="school">
@@ -141,16 +173,23 @@ const sections = [
           <span>Trusted voices</span>
           <span>Proven impact</span>
         </h2>
-        <div class="quote-wrap">
-          <p class="quote-label">{profile.testimonial.label}</p>
-          <p class="person">{profile.testimonial.name}</p>
-          <p class="person-role">{profile.testimonial.role}</p>
-          <blockquote>
-            <p>{profile.testimonial.quote}</p>
-          </blockquote>
-          <p class="quote-contact">
-            Contact: <a href={`mailto:${profile.testimonial.contact}`}>{profile.testimonial.contact}</a>
-          </p>
+        <div class="quotes">
+          {profile.testimonials.map((item) => (
+            <div class="quote-wrap">
+              {item.label && <p class="quote-label">{item.label}</p>}
+              <p class="person">{item.name}</p>
+              <p class="person-role">{item.role}</p>
+              {item.date && <p class="quote-date">{item.date}</p>}
+              <blockquote>
+                <p>{item.quote}</p>
+              </blockquote>
+              {item.contact && (
+                <p class="quote-contact">
+                  Contact: <a href={`mailto:${item.contact}`}>{item.contact}</a>
+                </p>
+              )}
+            </div>
+          ))}
         </div>
       </section>
 

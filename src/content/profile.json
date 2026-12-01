@@ -10,13 +10,32 @@
   "phoneHref": "+61438817866",
   "linkedin": "https://www.linkedin.com/in/lamle2507/",
   "resume": "/resume.pdf",
-  "testimonial": {
-    "label": "What say",
-    "quote": "Lam is one of the top students in my analytics courses. His work is consistently precise, data-driven, and technically competent. He demonstrates clear analytical reasoning, strong statistical understanding, and the ability to build end-to-end solutions without hand-holding.",
-    "name": "Daniel Skerl",
-    "role": "Associate Lecturer - Ex DS Blue Scope Australia",
-    "contact": "dskerl@uow.edu.au"
-  },
+  "testimonials": [
+    {
+      "label": "What say",
+      "name": "Daniel Skerl",
+      "role": "Associate Lecturer - Ex DS Blue Scope Australia",
+      "date": "",
+      "quote": "Lam is one of the top students in my analytics courses. His work is consistently precise, data-driven, and technically competent. He demonstrates clear analytical reasoning, strong statistical understanding, and the ability to build end-to-end solutions without hand-holding.",
+      "contact": "dskerl@uow.edu.au"
+    },
+    {
+      "label": "",
+      "name": "Bram Slotboom",
+      "role": "Managed Lam directly",
+      "date": "August 8, 2026",
+      "quote": "Lam did amazing during his internship. He provided us with real time dashboards, enabling us to make better business decisions on a daily basis. His quality of work was outstanding, just like his communication skills. He quickly understands what needs to be done, is proactive, communicates well and delivers quality work. Lam's a valuable asset to any business.",
+      "contact": ""
+    },
+    {
+      "label": "",
+      "name": "Gilbert NDAYISABA, Ph.D",
+      "role": "Financial Economist | RMIT Finance Lecturer",
+      "date": "December 8, 2023, Gilbert was Lam’s teacher",
+      "quote": "It is with great satisfaction that I highly recommend Lam, an exceptional economics student, for his remarkable achievements in my course, \"Diverse Economic Perspective.\" Over the semester, Lam consistently exhibited a profound understanding of economic theories and concepts, showcasing a keen analytical ability in applying them to real-world scenarios. His diligence and active participation in class discussions underscored his unwavering commitment to mastering the subject. I am confident that Lam will not only continue to excel in his academic endeavors but also make substantial contributions to the field of economic science or any future work he pursues.",
+      "contact": ""
+    }
+  ],
   "stacks": ["Power BI", "Excel", "SQL", "Python"],
   "expertise": [
     {
@@ -94,6 +113,32 @@
       "when": "Trimester 2, 2025"
     }
   ],
+  "awards": [
+    {
+      "title": "Postgraduate Academic Excellence Scholarship",
+      "org": "University of Wollongong",
+      "when": "Apr 2025",
+      "lines": [],
+      "points": [],
+      "href": "",
+      "hrefLabel": ""
+    },
+    {
+      "title": "Champion, RMIT Future Business Analyst 2024",
+      "org": "Issued by RMIT Business and Finance Club",
+      "when": "Oct 2024",
+      "lines": [
+        "Host: RMIT Vietnam Business and Finance Club",
+        "Scope: Over 1,000 participants, team of 4"
+      ],
+      "points": [
+        "Designed three practical, data-driven solution models for Techcombank’s digital transformation goals.",
+        "Evaluated each solution’s feasibility, potential impact, and implementation risks."
+      ],
+      "href": "https://www.facebook.com/reel/1210111903541271",
+      "hrefLabel": "Facebook reel"
+    }
+  ],
   "education": [
     {
       "title": "Dual Master of Business Analytics and Project Management",
@@ -106,7 +151,7 @@
     {
       "title": "Bachelor of Business (Economics and Finance)",
       "org": "RMIT University",
-      "detail": "Graduated with Distinction, 2024. WAM 80/100, top 5% of the cohort. Leading team in the 2024 RMIT Annual Business Case Competition."
+      "detail": "Graduated with Distinction, 2024. WAM 80/100, top 5% of the cohort."
     }
   ],
   "certifications": [
