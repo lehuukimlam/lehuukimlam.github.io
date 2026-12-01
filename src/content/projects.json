@@ -1,0 +1,26 @@
+[
+  {
+    "title": "Australian Economic & Industry Trends",
+    "href": "https://github.com/lehuukimlam/Aussie-Economy-Dashboard",
+    "summary": "Interactive Power BI dashboard fed by a Python ETL pipeline using ABS and RBA data. Tracks GDP, CPI, unemployment, cash rate, trade balance, and regional industry performance with structured, transparent modelling."
+  },
+  {
+    "title": "BTC Market Movement Analytics",
+    "href": "https://github.com/lehuukimlam/btc_analytics",
+    "summary": "Local ELT pipeline pulling BTC data from Binance, modelling it in DuckDB, exporting Parquet, and visualising period-based growth, volatility, drawdown, and interval-similarity metrics in a Power BI dashboard."
+  },
+  {
+    "title": "Databricks - Bank Churn",
+    "href": "https://github.com/lehuukimlam/databricks_bank_churn",
+    "summary": "End-to-end Databricks Lakehouse project simulating a retail bank churn engagement, covering ingestion, Bronze–Silver–Gold modeling, pipelines, dashboards, and governed AI exploration using Databricks-native tools."
+  },
+  {
+    "title": "Aussie Retail Reporting",
+    "href": "https://github.com/lehuukimlam/ausie-retail-reporting",
+    "summary": "End-to-end retail analytics on synthetic Aussie omnichannel data: MySQL → DLT → DuckDB → dbt (bronze/silver/gold, customer SCD2 snapshots) → Power BI and read-only text-to-SQL. Includes GitHub Actions CI, governance-as-code, and owner/accountant dashboards. Approved by the retail owner of World News Newsagency."
+  },
+  {
+    "title": "Ktech Data Solution",
+    "summary": "A project for Vietnamese students who want to get into data. A newsletter on data news and job trends, a monitoring sheet of the hiring market, and an interview-prep site built to help students land the job."
+  }
+]

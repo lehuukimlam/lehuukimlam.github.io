@@ -1,0 +1,142 @@
+{
+  "name": "Lam (David) Le",
+  "role": "BI & Data Analyst",
+  "locationLabel": "Viet Nam",
+  "city": "Sydney, NSW",
+  "intro": "Hi! I'm Lam (David) Le, a BI & Data Analyst. I transform data into valuable insights to drive strategic decisions.",
+  "summary": "CCBA-certified analyst and top-5% RMIT Finance grad. Built SQL/ELT stacks and Looker/Metabase dashboards that cut reporting 87% and supported AUD 18m/day trading volume. Scaling analytics at SalesMindAI while completing dual Masters in Business Analytics and Project Management at UOW.",
+  "email": "lehuukimlam@gmail.com",
+  "phone": "+61 438 817 866",
+  "phoneHref": "+61438817866",
+  "linkedin": "https://www.linkedin.com/in/lamle2507/",
+  "resume": "/resume.pdf",
+  "testimonial": {
+    "label": "What say",
+    "quote": "Lam is one of the top students in my analytics courses. His work is consistently precise, data-driven, and technically competent. He demonstrates clear analytical reasoning, strong statistical understanding, and the ability to build end-to-end solutions without hand-holding.",
+    "name": "Daniel Skerl",
+    "role": "Associate Lecturer - Ex DS Blue Scope Australia",
+    "contact": "dskerl@uow.edu.au"
+  },
+  "stacks": ["Power BI", "Excel", "SQL", "Python"],
+  "expertise": [
+    {
+      "title": "Data \\ Insights",
+      "lines": [
+        "ETL & Data Transformation  |  KPI Development  |  Segmentation Analysis",
+        "→ Insight-driven dashboards & automation – Ex BI Analyst, Nami Exchange (Assets Trading Platform)"
+      ]
+    },
+    {
+      "title": "Strategy \\ Growth",
+      "lines": [
+        "Business & Financial Analysis  |  Forecasting & Modelling  |  Growth Hacking Analytics",
+        "Market Research & Competitive Analysis  |  Portfolio & Risk Management"
+      ]
+    },
+    {
+      "title": "Execution",
+      "lines": [
+        "Stakeholder Management  |  Process Mapping (RACI, Miro, Workflow Design)",
+        "Communication & Presentation Skills  |  Client Engagement  |  Problem-Solving under Pressure"
+      ]
+    }
+  ],
+  "experience": [
+    {
+      "role": "Data Analyst",
+      "org": "SalesMindAI",
+      "dates": "Mar 2026 – Present",
+      "points": [
+        "Built SalesMind's end-to-end analytics stack across Xero, Stripe, Firebase → BigQuery/Dataform → Looker, automating finance and growth reporting for cash, revenue, MRR, churn, CLV, and customer analytics used daily by the Operations team.",
+        "Identified and resolved major data-quality issues, including a ~$46.5K cash-balance discrepancy and incomplete Stripe/Xero revenue logic; rebuilt source-of-truth models that reconciled reporting with operational systems.",
+        "Developed production-grade ELT, dimensional, and semantic models, plus customer enrichment and segmentation pipelines, enabling leadership to drill from company-level KPIs into customer-level revenue and churn drivers."
+      ]
+    },
+    {
+      "role": "Data Analyst",
+      "org": "Nami Exchange",
+      "dates": "Nov 2024 – Aug 2025",
+      "points": [
+        "Gave Growth, Partnerships, and Social teams self-serve KPI tracking by automating bi-weekly reports in Metabase and Sheets, and led 4 analysts.",
+        "Re-designed SQL pipelines in Metabase, cutting total reporting time by 87% (48 hours → 2 hours) for the Social and Partnership teams.",
+        "Ran customer-segmentation and revenue analyses in SQL; supported the push to AUD 18m daily futures volume.",
+        "Unblocked 50+ exec decisions with ad-hoc Excel and Metabase analyses, reducing wait time from days to hours."
+      ]
+    }
+  ],
+  "courses": [
+    {
+      "code": "MBAS905",
+      "name": "Advanced Business Analytics",
+      "mark": "89%",
+      "rank": "3rd of 18",
+      "when": "Trimester 2, 2026"
+    },
+    {
+      "code": "MBAS906",
+      "name": "Business Analytics Research Capstone",
+      "mark": "85%",
+      "rank": "Equal 3rd of 20",
+      "when": "Trimester 2, 2026"
+    },
+    {
+      "code": "MBAS923",
+      "name": "Big Data Management & Integration",
+      "mark": "88%",
+      "rank": "3rd of 133",
+      "when": "Trimester 2, 2026"
+    },
+    {
+      "code": "ACCY801",
+      "name": "Accounting and Financial Management",
+      "mark": "84%",
+      "rank": "3rd of 60",
+      "when": "Trimester 2, 2025"
+    }
+  ],
+  "education": [
+    {
+      "title": "Dual Master of Business Analytics and Project Management",
+      "org": "University of Wollongong",
+      "detail": "Expected 2027. WAM 85/100. Top performer in most analytics courses.",
+      "note": "First president of the UOW Sydney CBD Campus.",
+      "href": "https://www.uow.edu.au/newsroom/news/2026/meet-huu-kim-lam-le-president-of-the-uow-sportaholic-club.php",
+      "hrefLabel": "UOW news"
+    },
+    {
+      "title": "Bachelor of Business (Economics and Finance)",
+      "org": "RMIT University",
+      "detail": "Graduated with Distinction, 2024. WAM 80/100, top 5% of the cohort. Leading team in the 2024 RMIT Annual Business Case Competition."
+    }
+  ],
+  "certifications": [
+    {
+      "name": "SQL (Advanced)",
+      "issuer": "HackerRank"
+    },
+    {
+      "name": "Certification of Capability in Business Analysis",
+      "issuer": "International Institute of Business Analysis"
+    },
+    {
+      "name": "Business Analytics",
+      "issuer": "University of Illinois"
+    },
+    {
+      "name": "IBM Data Analyst",
+      "issuer": "IBM"
+    },
+    {
+      "name": "Online Internship, SalesMind AI",
+      "issuer": "Pagoda Projects",
+      "detail": "12-week certificate of completion, awarded 26 May 2026",
+      "image": "/certs/pagoda-salesmind.png"
+    },
+    {
+      "name": "Bootcamp Microsoft Fabric",
+      "issuer": "CBLE",
+      "detail": "Certificate of achievement",
+      "image": "/certs/microsoft-fabric.png"
+    }
+  ]
+}

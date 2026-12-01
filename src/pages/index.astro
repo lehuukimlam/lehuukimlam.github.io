@@ -1,0 +1,211 @@
+---
+import profile from "../content/profile.json";
+import projects from "../content/projects.json";
+import "../styles/global.css";
+
+const sections = [
+  { id: "about", num: "01", label: "About" },
+  { id: "testimonial", num: "02", label: "Testimonial" },
+  { id: "expertise", num: "03", label: "Expertises" },
+  { id: "projects", num: "04", label: "Projects" },
+];
+---
+
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{profile.name} — {profile.role}</title>
+    <meta name="description" content={profile.intro} />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..112,400..800&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <header class="topbar">
+      <a class="topbar-name" href="#top">{profile.name}</a>
+      <nav aria-label="Page">
+        {sections.map((section) => (
+          <a href={`#${section.id}`}>{section.label}</a>
+        ))}
+        <a href="#certifications">Certifications</a>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero" aria-label="Portfolio">
+        <h1 aria-label={`Portfolio. ${profile.name}`}>
+          <span class="hero-title">
+            <span aria-hidden="true">Port</span>
+            <span aria-hidden="true">folio</span>
+          </span>
+          <span class="hero-name">{profile.name}</span>
+        </h1>
+      </section>
+
+      <nav class="index" aria-label="Sections">
+        {sections.map((section) => (
+          <a href={`#${section.id}`}>
+            <span>{section.num}</span>
+            {section.label}
+          </a>
+        ))}
+      </nav>
+
+      <section class="about" id="about">
+        <div class="about-grid">
+          <div>
+            <h2 class="about-name">{profile.name}</h2>
+            <p class="about-place">{profile.locationLabel}</p>
+          </div>
+          <div class="about-copy">
+            <p>{profile.intro}</p>
+            <p>{profile.summary}</p>
+            <p class="about-label">Resume</p>
+            <a href={profile.resume}>PDF</a>
+            <p class="about-label">Contact</p>
+            <ul class="contact-list">
+              <li><a href={`mailto:${profile.email}`}>{profile.email}</a></li>
+              <li><a href={`tel:${profile.phoneHref}`}>{profile.phone}</a></li>
+              <li><a href={profile.linkedin}>{profile.linkedin}</a></li>
+              <li>{profile.city}</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="block">
+          <h2>Experience</h2>
+          {profile.experience.map((job) => (
+            <article class="role">
+              <div>
+                <h3>{job.role}</h3>
+                <p class="meta">{job.org}</p>
+                <p class="meta">{job.dates}</p>
+              </div>
+              <ul>
+                {job.points.map((point) => (
+                  <li>{point}</li>
+                ))}
+              </ul>
+            </article>
+          ))}
+        </div>
+
+        <div class="block">
+          <h2>Top courses</h2>
+          <ul class="courses">
+            {profile.courses.map((course) => (
+              <li>
+                <p class="mark">{course.mark}</p>
+                <div>
+                  <h3>{course.name}</h3>
+                  <p class="meta">
+                    {course.code} · {course.when}
+                  </p>
+                </div>
+                <p class="rank">{course.rank}</p>
+              </li>
+            ))}
+          </ul>
+        </div>
+
+        <div class="block">
+          <h2>Education</h2>
+          {profile.education.map((school) => (
+            <article class="school">
+              <div>
+                <h3>{school.title}</h3>
+                <p class="meta">{school.org}</p>
+              </div>
+              <div>
+                <p>{school.detail}</p>
+                {school.note && <p>{school.note}</p>}
+                {school.href && (
+                  <p>
+                    <a href={school.href}>{school.hrefLabel}</a>
+                  </p>
+                )}
+              </div>
+            </article>
+          ))}
+        </div>
+      </section>
+
+      <section class="band" id="testimonial">
+        <p class="section-kicker">02 Testimonial</p>
+        <h2 class="display stack">
+          <span>Trusted voices</span>
+          <span>Proven impact</span>
+        </h2>
+        <div class="quote-wrap">
+          <p class="quote-label">{profile.testimonial.label}</p>
+          <p class="person">{profile.testimonial.name}</p>
+          <p class="person-role">{profile.testimonial.role}</p>
+          <blockquote>
+            <p>{profile.testimonial.quote}</p>
+          </blockquote>
+          <p class="quote-contact">
+            Contact: <a href={`mailto:${profile.testimonial.contact}`}>{profile.testimonial.contact}</a>
+          </p>
+        </div>
+      </section>
+
+      <section class="band" id="expertise">
+        <div class="expertise-head">
+          <p class="section-kicker">03 Expertise</p>
+          <ul class="stacks" aria-label="Tools">
+            {profile.stacks.map((tool) => (
+              <li>{tool}</li>
+            ))}
+          </ul>
+        </div>
+        {profile.expertise.map((group) => (
+          <div class="group">
+            <h2 class="display">{group.title}</h2>
+            {group.lines.map((line) => (
+              <p>{line}</p>
+            ))}
+          </div>
+        ))}
+      </section>
+
+      <section class="band" id="projects">
+        <p class="section-kicker">04 Projects</p>
+        {projects.map((project) => (
+          <article class="project">
+            <h3>{project.title}</h3>
+            {project.href ? (
+              <a href={project.href}>GitHub</a>
+            ) : (
+              <span />
+            )}
+            <p>{project.summary}</p>
+          </article>
+        ))}
+      </section>
+
+      <section class="band certs" id="certifications">
+        <h2 class="section-kicker">My certifications</h2>
+        <ul class="cert-grid">
+          {profile.certifications.map((cert) => (
+            <li>
+              {cert.image && <img src={cert.image} alt="" />}
+              <p>{cert.issuer}</p>
+              <h3>{cert.name}</h3>
+              {cert.detail && <p class="cert-detail">{cert.detail}</p>}
+            </li>
+          ))}
+        </ul>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <span>{profile.name}</span>
+      <a href={`mailto:${profile.email}`}>{profile.email}</a>
+    </footer>
+  </body>
+</html>
