@@ -1,5 +1,5 @@
 import { defineConfig } from "astro/config";
 
 export default defineConfig({
-  site: "https://lamle.pages.dev",
+  site: "https://lehuukimlam.github.io",
 });

@@ -45,7 +45,7 @@
     {
       "role": "Data Analyst",
       "org": "SalesMindAI",
-      "dates": "Mar 2026 – Present",
+      "dates": "Mar 2026 – Aug 2026",
       "points": [
         "Built SalesMind's end-to-end analytics stack across Xero, Stripe, Firebase → BigQuery/Dataform → Looker, automating finance and growth reporting for cash, revenue, MRR, churn, CLV, and customer analytics used daily by the Operations team.",
         "Identified and resolved major data-quality issues, including a ~$46.5K cash-balance discrepancy and incomplete Stripe/Xero revenue logic; rebuilt source-of-truth models that reconciled reporting with operational systems.",
